@@ -1,13 +1,54 @@
-Hi, I’m Solana Garfunkel
-I study computer science and entrepreneurship at the University of Miami, where I expect to graduate in May 2027. I like working on the details between a first idea in Figma and an interface someone can actually use.
+# Hi, I'm Solana Garfunkel 👋
 
-Portfolio · LinkedIn
-What I’m building
-SkinHaus · TypeScript & Expo
-How do you turn a shelf full of skincare products into a morning and evening routine you can stick to? I’m building a mobile-first app around that question. The prototype uses sample data locally. I’m exploring how to make budget part of the routine from the start.
-Stamped · In development
-I spent my first semester of college in Rome. Now I’m designing a digital passport for students who want to remember the places they loved and pass practical tips along to the next class. I pitched Stamped in an entrepreneurship course and kept developing it after the semester.
-More of my work
-- Personal portfolio — A single-page site with interactive SVG artwork, project stories and reduced-motion support.
-- Dynamic Data — JavaScript and React coursework, including a travel admin project for managing destinations.
-I’m interested in software development and product roles where I can work closely with designers and users. Let’s connect on LinkedIn.
+Computer Science & Entrepreneurship at the University of Miami  
+Expected Graduation: May 2027
+
+I'm interested in building digital products that bring together technology, creativity, and everyday experiences. I enjoy turning ideas into functional applications, experimenting with emerging technologies, and exploring product design.
+
+[Portfolio](https://solgarfunkel.github.io/) · [LinkedIn](https://www.linkedin.com/in/solanagarfunkel/)
+
+---
+
+## Currently Building
+
+### ✈️ Stamped
+A social travel and lifestyle discovery platform designed for college students. Inspired by my own study abroad experience in Rome, Stamped brings together travel planning, recommendations, and a personalized digital passport.
+
+**Status:** In development
+
+### 🧴 [SkinHaus](https://github.com/solgarfunkel/skinhaus)
+A personalized skincare platform designed to help users build skincare routines based on their individual needs, preferences, and budgets.
+
+**Technologies:** TypeScript, React Native, Expo  
+**Status:** In development
+
+---
+
+## Technical Skills
+
+**Languages**  
+Python · Java · C · TypeScript · HTML · CSS
+
+**Frameworks & Development**  
+React · React Native · Expo · Git · Unix
+
+**Design & Tools**  
+Figma · Adobe Photoshop · VS Code · Canva
+
+**AI-Assisted Development**  
+Cursor · Claude Code · OpenAI Codex
+
+---
+
+## More of My Work
+
+- [Personal Portfolio](https://solgarfunkel.github.io/)
+- [Dynamic Data](https://github.com/solgarfunkel/DD2026) — JavaScript and React coursework
+
+---
+
+## Let's Connect
+
+I'm open to opportunities in software development, product management, AI, and entrepreneurship.
+
+[LinkedIn](https://www.linkedin.com/in/solanagarfunkel/) · [Email](mailto:soligarfunkel@gmail.com)
